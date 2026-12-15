@@ -1,0 +1,21 @@
+{
+  "name": "swerve_vehicle_descriptors",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/rust:1": {
+      "version": "latest"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "EditorConfig.EditorConfig",
+        "rust-lang.rust-analyzer"
+      ],
+      "settings": {
+        "files.eol": "\n"
+      }
+    }
+  }
+}
