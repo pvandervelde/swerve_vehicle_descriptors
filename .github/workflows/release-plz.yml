@@ -25,7 +25,7 @@ jobs:
           token: ${{ steps.generate-token.outputs.token }}
 
       - name: Install Rust toolchain
-        uses: dtolnay/rust-toolchain@stable
+        uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
 
       - name: Run release-plz
         uses: release-plz/action@2d634174257b7f46339e7533865a910743a0c5c9 # v0.5
