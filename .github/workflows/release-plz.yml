@@ -28,7 +28,7 @@ jobs:
         uses: dtolnay/rust-toolchain@stable
 
       - name: Run release-plz
-        uses: release-plz/action@2d634174257b7f46339e7533865a910743a0c5c9 # v0.5
+        uses: release-plz/action@657f8e1af14ddd2a742c9aa156dcf4074329f273 # v0.5
 
         env:
           GITHUB_TOKEN: ${{ steps.generate-token.outputs.token }}
